@@ -19,6 +19,7 @@ merged into `slop` early. Each was merged as-is (no fork-side edits) with a
 | [#124989](https://github.com/godotengine/godot/pull/124989) | Don't print remapped path if it's the same | `a1e09059ebe321db5533029337d631a13ca3fd71` | 2026-11-05 |
 | [#123078](https://github.com/godotengine/godot/pull/123078) | Add texel density preview view | `4df40671ef84ab57efd8f28aadaba6c9c80b4e42` | 2026-11-10 |
 | [#125826](https://github.com/godotengine/godot/pull/125826) | Clamp roughness before GGX functions to avoid NaNs caused by denormals | `d078b6e5cb529ae14cec4fd72788c7a2a2236073` | 2026-11-28 |
+| [#125806](https://github.com/godotengine/godot/pull/125806) | use correct mesh lod for shadows when scale 3d is used | `06a822494ac98c35375492a96b70b9aea7104e40` | 2026-11-28 |
 
 ## Re-syncing
 
