@@ -24,6 +24,7 @@ merged into `slop` early. Each was merged as-is (no fork-side edits) with a
 | [#125733](https://github.com/godotengine/godot/pull/125733) | [ZipIO] Always read info and name separately. | `fedfe6614402f603388ca83e88c66394b1420888` | 2026-11-28 |
 | [#125734](https://github.com/godotengine/godot/pull/125734) | Use the ZIP Store method for ZIPPacker entries with no compression | `b04b18cf1b5bc102a50f90b7860b95050ae4ed55` | 2026-11-28 |
 | [#125582](https://github.com/godotengine/godot/pull/125582) | Use clamped attribute error during LOD simplification | `859568b9c252440594eb65c5f6be545154d07e70` | 2026-11-28 |
+| [#125831](https://github.com/godotengine/godot/pull/125831) | [Windows] Fix `screen_set_keep_on`. | `ba52842d98c70427ae90a6ce005f1c1be28b7e4d` | 2026-11-28 |
 
 ## Re-syncing
 
