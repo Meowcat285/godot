@@ -20,6 +20,7 @@ merged into `slop` early. Each was merged as-is (no fork-side edits) with a
 | [#123078](https://github.com/godotengine/godot/pull/123078) | Add texel density preview view | `4df40671ef84ab57efd8f28aadaba6c9c80b4e42` | 2026-11-10 |
 | [#125826](https://github.com/godotengine/godot/pull/125826) | Clamp roughness before GGX functions to avoid NaNs caused by denormals | `d078b6e5cb529ae14cec4fd72788c7a2a2236073` | 2026-11-28 |
 | [#125806](https://github.com/godotengine/godot/pull/125806) | use correct mesh lod for shadows when scale 3d is used | `06a822494ac98c35375492a96b70b9aea7104e40` | 2026-11-28 |
+| [#124138](https://github.com/godotengine/godot/pull/124138) | editor: Improve filesystem dock and import performance | `51cbd486630e545f837cd9a22cde187b8e97f4b2` | 2026-11-28 |
 
 ## Re-syncing
 
